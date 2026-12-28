@@ -34,4 +34,4 @@ pip-audit==2.10.1
 # For build step in CI
 build==1.6.1
 # For pre-commit-update check
-pyyaml==6.0.4
+pyyaml==6.0.5
